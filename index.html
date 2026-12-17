@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+    <script>
+        // Weiterleitung nur auf GitHub Pages -> Cloudflare (Cloudflare selbst bleibt unberührt)
+        if (location.hostname === "kwonrosportschule.github.io") {
+            var ziel = "https://kwonro-imagebroschuere.soft-hill-4630.workers.dev/";
+            var pfad = location.pathname.replace(/^\/kwonro-imagebroschuere\/?/, "");
+            location.replace(ziel + pfad + location.search + location.hash);
+        }
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0C2340">
